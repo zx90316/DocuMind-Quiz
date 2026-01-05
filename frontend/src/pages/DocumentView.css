@@ -1,0 +1,161 @@
+/* Document View Styles */
+.document-view {
+    animation: fadeIn 0.3s ease;
+}
+
+.document-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.document-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.document-title h1 {
+    font-size: 1.5rem;
+}
+
+.document-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.status-hint {
+    background: var(--gray-100);
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    margin-bottom: 20px;
+    color: var(--gray-600);
+    font-size: 14px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.tab {
+    padding: 12px 20px;
+    border: none;
+    background: none;
+    color: var(--gray-500);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+}
+
+.tab:hover:not(:disabled) {
+    color: var(--gray-700);
+}
+
+.tab.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+.tab:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.tab-content {
+    background: white;
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+}
+
+/* Editor Container */
+.editor-container {
+    margin-bottom: 20px;
+}
+
+.content-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.chunk-options {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.chunk-options .form-input {
+    width: auto;
+}
+
+/* Chunks List */
+.chunks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.chunk-card {
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.chunk-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: var(--gray-50);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.chunk-index {
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+.chunk-stats {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    color: var(--gray-500);
+}
+
+.chunk-content {
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--gray-600);
+    white-space: pre-wrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .document-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .content-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .chunk-options {
+        flex-wrap: wrap;
+    }
+}

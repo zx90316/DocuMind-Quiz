@@ -1,0 +1,122 @@
+/* Exam Generator Styles */
+.exam-generator {
+    animation: fadeIn 0.3s ease;
+}
+
+.generator-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 24px;
+}
+
+/* Settings Panel */
+.settings-panel {
+    height: fit-content;
+    position: sticky;
+    top: 24px;
+}
+
+.form-group.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.form-group.checkbox input {
+    width: 18px;
+    height: 18px;
+}
+
+.selected-count {
+    text-align: center;
+    padding: 16px;
+    background: var(--gray-50);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    color: var(--gray-600);
+}
+
+.selected-count strong {
+    color: var(--primary);
+    font-size: 20px;
+}
+
+/* Questions Panel */
+.questions-panel .card-header {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.selection-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.question-selection-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.question-select-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.question-select-card:hover {
+    border-color: var(--primary);
+    background: rgba(102, 126, 234, 0.02);
+}
+
+.question-select-card.selected {
+    border-color: var(--primary);
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.question-checkbox {
+    padding-top: 2px;
+}
+
+.question-checkbox input {
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+}
+
+.question-content {
+    flex: 1;
+}
+
+.question-num {
+    display: inline-block;
+    font-weight: 600;
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+.question-preview {
+    color: var(--gray-700);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .generator-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-panel {
+        position: static;
+    }
+}

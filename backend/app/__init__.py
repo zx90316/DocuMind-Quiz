@@ -1,0 +1,3 @@
+"""
+DocuMind Quiz - Application Package
+"""

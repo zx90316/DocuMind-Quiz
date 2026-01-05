@@ -1,0 +1,146 @@
+/* Document Upload Styles */
+.upload-page {
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeIn 0.3s ease;
+}
+
+.drop-zone {
+    border: 2px dashed var(--gray-300);
+    border-radius: var(--radius-lg);
+    padding: 60px 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: var(--gray-50);
+}
+
+.drop-zone:hover {
+    border-color: var(--primary);
+    background: rgba(102, 126, 234, 0.02);
+}
+
+.drop-zone.drag-over {
+    border-color: var(--primary);
+    background: rgba(102, 126, 234, 0.05);
+    transform: scale(1.01);
+}
+
+.drop-zone.has-file {
+    padding: 30px;
+    background: white;
+    border-style: solid;
+    border-color: var(--primary);
+}
+
+.drop-zone-content {
+    color: var(--gray-500);
+}
+
+.drop-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.drop-zone-content h3 {
+    color: var(--gray-700);
+    margin-bottom: 8px;
+}
+
+.drop-zone-content p {
+    margin-bottom: 12px;
+}
+
+.file-hint {
+    font-size: 12px;
+    color: var(--gray-400);
+}
+
+/* File Preview */
+.file-preview {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background: var(--gray-50);
+    border-radius: var(--radius);
+}
+
+.file-icon {
+    font-size: 36px;
+}
+
+.file-info {
+    flex: 1;
+    text-align: left;
+}
+
+.file-name {
+    display: block;
+    font-weight: 600;
+    color: var(--gray-800);
+    margin-bottom: 4px;
+}
+
+.file-size {
+    font-size: 13px;
+    color: var(--gray-500);
+}
+
+.remove-file {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    background: var(--gray-200);
+    color: var(--gray-600);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.remove-file:hover {
+    background: var(--danger);
+    color: white;
+}
+
+/* Upload Progress */
+.upload-progress {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.upload-progress .progress {
+    flex: 1;
+}
+
+.progress-text {
+    font-weight: 600;
+    color: var(--primary);
+    min-width: 40px;
+}
+
+/* Upload Actions */
+.upload-actions {
+    margin-top: 24px;
+    text-align: center;
+}
+
+/* Instructions Card */
+.instructions-card {
+    margin-top: 24px;
+}
+
+.instructions-card h3 {
+    margin-bottom: 16px;
+}
+
+.instructions-card ol {
+    padding-left: 20px;
+    color: var(--gray-600);
+}
+
+.instructions-card li {
+    margin-bottom: 8px;
+}
