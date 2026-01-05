@@ -54,3 +54,6 @@ logs/
 tmp/
 temp/
 *.tmp
+
+#Model files
+Model_Files

@@ -130,8 +130,8 @@ async def lifespan(app: FastAPI):
     logger.info("🚀 應用程式啟動中，開始載入模型...")
     logger.info("環境變數 CUDA_VISIBLE_DEVICES: %s", os.environ.get('CUDA_VISIBLE_DEVICES'))
 
-    # 自動切換到專案根目錄
-    project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"))
+    # 自動切換到專案根目錄 (BGE_Api.py 位於專案根目錄)
+    project_root = os.path.abspath(os.path.dirname(__file__))
     os.chdir(project_root)
     sys.path.append(project_root)
 
